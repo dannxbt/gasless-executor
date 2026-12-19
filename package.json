@@ -15,7 +15,7 @@
   "devDependencies": {
     "@nomicfoundation/hardhat-ignition-ethers": "^0.15.6",
     "@nomicfoundation/hardhat-toolbox-viem": "^2.0.0",
-    "hardhat": "^2.22.13"
+    "hardhat": "^2.30.0"
   },
   "dependencies": {
     "@gelatonetwork/relay-context": "^4.0.0",
