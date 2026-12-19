@@ -13,7 +13,7 @@
   "license": "ISC",
   "description": "executor that uses gelato relay sdk",
   "devDependencies": {
-    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.6",
+    "@nomicfoundation/hardhat-ignition-ethers": "^3.1.6",
     "@nomicfoundation/hardhat-toolbox-viem": "^2.0.0",
     "hardhat": "^2.22.13"
   },
