@@ -24,6 +24,18 @@
     "dotenv": "^16.4.5"
   },
   "overrides": {
-    "elliptic": "6.6.1"
+    "elliptic": "6.6.1",
+    "axios": "1.22.0",
+    "ws": "8.23.0",
+    "adm-zip": "0.6.1",
+    "undici": "6.29.1",
+    "lodash": "4.18.0",
+    "picomatch": "2.3.2",
+    "serialize-javascript": "7.0.3",
+    "tmp": "0.2.7",
+    "ws@7": "7.5.14",
+    "ws@8": "8.23.0",
+    "picomatch@2": "2.3.2",
+    "picomatch@4": "4.0.4"
   }
 }
