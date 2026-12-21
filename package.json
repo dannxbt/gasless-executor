@@ -13,9 +13,9 @@
   "license": "ISC",
   "description": "executor that uses gelato relay sdk",
   "devDependencies": {
-    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.6",
-    "@nomicfoundation/hardhat-toolbox-viem": "^2.0.0",
-    "hardhat": "^2.22.13"
+    "@nomicfoundation/hardhat-ignition-ethers": "^3.1.6",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "hardhat": "^3.25.0"
   },
   "dependencies": {
     "@gelatonetwork/relay-context": "^4.0.0",
